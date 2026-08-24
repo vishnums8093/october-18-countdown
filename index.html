@@ -26,14 +26,21 @@ h1{margin:3px 0;font-size:clamp(36px,5.8vw,70px);line-height:.9}
 .love{font-size:clamp(10px,1.4vw,16px);font-weight:650;margin-top:5px}
 #finished{display:none;font-size:26px;font-weight:800;padding:8px}
 @media(max-width:650px){
- body{padding:0}
- .card{border-radius:0;border-left:0;border-right:0}
- .left-writing{left:4%;top:5%;width:32%;font-size:clamp(22px,6vw,36px)}
- .right-writing{right:1.5%;bottom:17%;width:22%;font-size:clamp(15px,4vw,25px)}
- .center{width:59%;bottom:4%}
- .countdown{gap:3px}
- .unit{padding:7px 2px;border-radius:8px}
- .label{font-size:5px}
+ body{padding:0;min-height:100svh;overflow:hidden}
+ .card{width:100vw;height:100svh;min-height:100svh;aspect-ratio:auto;border-radius:0;border:0;overflow:hidden}
+ .photo{object-position:center center}
+ .left-writing{left:6%;top:7%;width:88%;font-size:clamp(30px,9vw,48px);line-height:1.02}
+ .right-writing{right:6%;bottom:25%;width:52%;font-size:clamp(22px,6vw,34px);line-height:1.05}
+ .center{width:90%;left:50%;bottom:5%;}
+ .kicker{font-size:clamp(8px,2.6vw,13px)}
+ h1{font-size:clamp(42px,13vw,68px)}
+ .subtitle{font-size:clamp(12px,4vw,18px)}
+ .date{font-size:clamp(11px,3.5vw,16px);padding:6px 13px}
+ .countdown{gap:5px;margin-top:9px}
+ .unit{padding:10px 3px;border-radius:10px}
+ .number{font-size:clamp(28px,9vw,44px)}
+ .label{font-size:7px}
+ .love{font-size:clamp(11px,3.2vw,15px);margin-top:6px}
 }
 </style>
 </head>
@@ -43,6 +50,13 @@ h1{margin:3px 0;font-size:clamp(36px,5.8vw,70px);line-height:.9}
 <div class="shade"></div>
 
 <div class="left-writing">
+Counting<br>
+the days<br>
+until we<br>
+<span class="pink">meet ❤️</span>
+</div>
+
+<div class="right-writing">
 Can't wait<br>
 to hold you<br>
 in my arms<br>
